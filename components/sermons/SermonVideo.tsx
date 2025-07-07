@@ -1,10 +1,10 @@
 export function SermonVideo({ title, url }: { title: string; url: string }) {
   return (
-    <div className="mb-8">
-      <div className="aspect-video mb-2">
+    <div className="min-w-[400px] flex-shrink-0 rounded-lg shadow-md bg-white p-4 hover:shadow-lg transition-shadow">
+      <div className="aspect-video w-full mb-2">
         <iframe
           width="100%"
-          height="315"
+          height="100%"
           src={url}
           title={title}
           frameBorder="0"
@@ -12,7 +12,7 @@ export function SermonVideo({ title, url }: { title: string; url: string }) {
           allowFullScreen
         ></iframe>
       </div>
-      <h3 className="text-lg font-semibold">{title}</h3>
+      <h3 className="text-lg font-semibold mb-2 text-center">{title}</h3>
     </div>
   );
 }
