@@ -1,16 +1,26 @@
-import { Card, CardContent, CardTitle } from "@/components/ui/card";
+import { OnlineGivingCard } from "./OnlineGivingCard";
+import { MobileMoneyCard } from "./MobileMoneyCard";
+import { BankTransferCard } from "./BankTransferCard";
+import { InPersonGivingCard } from "./InPersonGivingCard";
+import { MailCheckCard } from "./MailCheckCard";
+import { SpecialCampaignsCard } from "./SpecialCampaignsCard";
 
 export function DonateInfo() {
   return (
-    <Card className="mb-6">
-      <CardContent>
-        <CardTitle className="mb-2">How to Donate</CardTitle>
-        <ul className="list-disc list-inside text-muted-foreground space-y-2">
-          <li>Bank Transfer: 123-456789, Church Bank</li>
-          <li>Mobile Money: 555-1234</li>
-          <li>Online: <a href="#" className="underline hover:text-primary">Donate Online</a></li>
-        </ul>
-      </CardContent>
-    </Card>
+    <div id="donation-methods" className="space-y-8">
+      {/* Main donation methods grid */}
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 justify-around">
+        <OnlineGivingCard />
+        <MobileMoneyCard />
+        <InPersonGivingCard />
+        <MailCheckCard />
+        <SpecialCampaignsCard />
+      </div>
+      
+      {/* Bank transfer section - separate for better layout */}
+      <div className="max-w-2xl mx-auto">
+        <BankTransferCard />
+      </div>
+    </div>
   );
 }

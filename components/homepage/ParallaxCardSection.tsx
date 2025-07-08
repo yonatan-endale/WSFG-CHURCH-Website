@@ -4,27 +4,27 @@ import React, { useRef } from "react";
 const cards = [
 	{
 		image:
-			"https://images.unsplash.com/photo-1479660656269-197ebb83b540?dpr=2&auto=compress,format&fit=crop&w=1199&h=798&q=80&cs=tinysrgb&crop=",
-		title: "Canyons",
-		content: "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+			"https://images.unsplash.com/photo-1519491050282-cf00c82424b4?dpr=2&auto=compress,format&fit=crop&w=1199&h=798&q=80&cs=tinysrgb&crop=",
+		title: "Worship",
+		content: "Experience meaningful worship in our welcoming sanctuary every Sunday.",
 	},
 	{
 		image:
-			"https://images.unsplash.com/photo-1479659929431-4342107adfc1?dpr=2&auto=compress,format&fit=crop&w=1199&h=799&q=80&cs=tinysrgb&crop=",
-		title: "Beaches",
-		content: "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+			"https://images.unsplash.com/photo-1529390079861-591de354faf5?dpr=2&auto=compress,format&fit=crop&w=1199&h=799&q=80&cs=tinysrgb&crop=",
+		title: "Community",
+		content: "Build lasting relationships and find your place in our church family.",
 	},
 	{
 		image:
-			"https://images.unsplash.com/photo-1479644025832-60dabb8be2a1?dpr=2&auto=compress,format&fit=crop&w=1199&h=799&q=80&cs=tinysrgb&crop=",
-		title: "Trees",
-		content: "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+			"https://images.unsplash.com/photo-1437603568260-1950d3ca6eab?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+		title: "Prayer",
+		content: "Join us in prayer and discover the power of faith in community.",
 	},
 	{
 		image:
-			"https://images.unsplash.com/photo-1479621051492-5a6f9bd9e51a?dpr=2&auto=compress,format&fit=crop&w=1199&h=811&q=80&cs=tinysrgb&crop=",
-		title: "Lakes",
-		content: "Lorem ipsum dolor sit amet, consectetur adipisicing elit.",
+			"https://images.unsplash.com/photo-1559027615-cd4628902d4a?dpr=2&auto=compress,format&fit=crop&w=1199&h=811&q=80&cs=tinysrgb&crop=",
+		title: "Service",
+		content: "Make a difference in our community through acts of love and service.",
 	},
 ];
 
@@ -39,7 +39,12 @@ function ParallaxCard({
 }) {
 	const cardRef = useRef<HTMLDivElement>(null);
 	const [style, setStyle] = React.useState({});
-	const [bgStyle, setBgStyle] = React.useState({});
+	const [bgStyle, setBgStyle] = React.useState<React.CSSProperties>({
+		backgroundImage: `url(${image})`,
+		backgroundPosition: "50% 50%",
+		transform: "scale(1)",
+		opacity: 0.8,
+	});
 
 	function handleMouseMove(e: React.MouseEvent) {
 		const card = cardRef.current;
@@ -116,11 +121,10 @@ function ParallaxCard({
 						position: "absolute",
 						top: -20,
 						left: -20,
-						width: "100%",
-						height: "100%",
-						padding: 20,
+						width: "calc(100% + 40px)",
+						height: "calc(100% + 40px)",
 						backgroundRepeat: "no-repeat",
-						backgroundPosition: "center",
+						backgroundPosition: "50% 50%",
 						backgroundSize: "cover",
 						pointerEvents: "none",
 						...bgStyle,
@@ -155,10 +159,13 @@ function ParallaxCard({
 
 export function ParallaxCardSection() {
 	return (
-		<section className="py-16 bg-[#BCAAA4]">
-			<h1 className="text-2xl font-bold text-center mb-8 text-[#5D4037]">
-				Hover over the cards
+		<section className="py-16 bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-100">
+			<h1 className="text-4xl font-bold text-center mb-4 text-slate-800">
+				Discover Your Faith Journey
 			</h1>
+			<p className="text-xl text-center mb-12 text-slate-600 max-w-2xl mx-auto">
+				Explore the many ways you can connect, grow, and serve in our church community
+			</p>
 			<div className="flex flex-wrap justify-center px-8">
 				{cards.map((card) => (
 					<ParallaxCard key={card.title} {...card} />

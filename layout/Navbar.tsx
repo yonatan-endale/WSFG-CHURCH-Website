@@ -10,7 +10,7 @@ import {
 import Link from "next/link";
 
 const components = [
-  { title: "Services", href: "/services", description: "Explore our worship services and community events." },
+  { title: "Mission", href: "/mission", description: "Explore our worship Mission and community events." },
   { title: "Donate", href: "/donate", description: "Support our mission through donations." },
   { title: "Get Involved", href: "/get-involved", description: "Join our volunteer programs and small groups." },
 ];
@@ -24,7 +24,7 @@ export function Navbar() {
           <NavigationMenuList>
             <NavigationMenuItem>
               <NavigationMenuTrigger>Explore</NavigationMenuTrigger>
-              <NavigationMenuContent>
+              <NavigationMenuContent className="overflow-hidden">
                 <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
                   <li className="row-span-3">
                     <NavigationMenuLink asChild>
@@ -46,19 +46,28 @@ export function Navbar() {
                       {component.description}
                     </ListItem>
                   ))}
+
                 </ul>
               </NavigationMenuContent>
             </NavigationMenuItem>
+
             <NavigationMenuItem>
               <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
                 <Link href="/sermons">Sermons</Link>
               </NavigationMenuLink>
             </NavigationMenuItem>
+
             <NavigationMenuItem>
               <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
-                <Link href="/blog">Blog</Link>
               </NavigationMenuLink>
             </NavigationMenuItem>
+
+            <NavigationMenuLink asChild>
+              <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <Link href="/contact">Contact</Link>
+              </NavigationMenuLink>
+            </NavigationMenuLink>
+
           </NavigationMenuList>
         </NavigationMenu>
       </div>

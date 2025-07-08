@@ -1,58 +1,151 @@
 export function Footer() {
   return (
-    <footer className="w-full border-t bg-background py-6 mt-12">
-      <div className="container mx-auto flex flex-col items-center gap-2 text-center text-muted-foreground text-sm">
-        <div className="flex gap-4 mb-2">
-          <a
-            href="https://facebook.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Facebook"
-            className="hover:text-primary"
-          >
-            <svg
-              width="20"
-              height="20"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path d="M22.675 0h-21.35C.595 0 0 .592 0 1.326v21.348C0 23.408.595 24 1.326 24H12.82v-9.294H9.692v-3.622h3.127V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.797.143v3.24l-1.918.001c-1.504 0-1.797.715-1.797 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.406 24 24 23.408 24 22.674V1.326C24 .592 23.406 0 22.675 0" />
-            </svg>
-          </a>
-          <a
-            href="https://twitter.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Twitter"
-            className="hover:text-primary"
-          >
-            <svg
-              width="20"
-              height="20"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path d="M24 4.557a9.93 9.93 0 0 1-2.828.775 4.932 4.932 0 0 0 2.165-2.724c-.951.564-2.005.974-3.127 1.195A4.92 4.92 0 0 0 16.616 3c-2.73 0-4.942 2.21-4.942 4.936 0 .386.045.762.127 1.124C7.728 8.807 4.1 6.884 1.671 3.965c-.423.722-.666 1.561-.666 2.475 0 1.708.87 3.216 2.188 4.099a4.904 4.904 0 0 1-2.237-.616c-.054 2.281 1.581 4.415 3.949 4.89-.386.104-.793.16-1.213.16-.297 0-.583-.028-.862-.08.584 1.822 2.28 3.148 4.29 3.184A9.868 9.868 0 0 1 0 21.543a13.94 13.94 0 0 0 7.548 2.209c9.057 0 14.009-7.496 14.009-13.986 0-.213-.005-.425-.014-.636A9.936 9.936 0 0 0 24 4.557z" />
-            </svg>
-          </a>
-          <a
-            href="https://instagram.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Instagram"
-            className="hover:text-primary"
-          >
-            <svg
-              width="20"
-              height="20"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 1.366.062 2.633.334 3.608 1.308.974.974 1.246 2.241 1.308 3.608.058 1.266.069 1.646.069 4.85s-.012 3.584-.07 4.85c-.062 1.366-.334 2.633-1.308 3.608-.974.974-2.241 1.246-3.608 1.308-1.266.058-1.646.069-4.85.069s-3.584-.012-4.85-.07c-1.366-.062-2.633-.334-3.608-1.308-.974-.974-1.246-2.241-1.308-3.608C2.175 15.647 2.163 15.267 2.163 12s.012-3.584.07-4.85c.062-1.366.334-2.633 1.308-3.608.974-.974 2.241-1.246 3.608-1.308C8.416 2.175 8.796 2.163 12 2.163zm0-2.163C8.741 0 8.332.013 7.052.072 5.775.131 4.602.425 3.635 1.392 2.668 2.359 2.374 3.532 2.315 4.808 2.256 6.088 2.243 6.497 2.243 12c0 5.503.013 5.912.072 7.192.059 1.276.353 2.449 1.32 3.416.967.967 2.14 1.261 3.416 1.32 1.28.059 1.689.072 7.192.072s5.912-.013 7.192-.072c1.276-.059 2.449-.353 3.416-1.32.967-.967 1.261-2.14 1.32-3.416.059-1.28.072-1.689.072-7.192s-.013-5.912-.072-7.192c-.059-1.276-.353-2.449-1.32-3.416C21.449.425 20.276.131 19 .072 17.72.013 17.311 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zm0 10.162a3.999 3.999 0 1 1 0-7.998 3.999 3.999 0 0 1 0 7.998zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
-            </svg>
-          </a>
+    <footer className="w-full bg-gradient-to-br from-slate-800 via-slate-900 to-slate-950 relative overflow-hidden">
+      {/* Background decorative elements */}
+      <div className="absolute top-0 left-0 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
+      <div className="absolute bottom-0 right-0 w-80 h-80 bg-purple-500/10 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+      
+      <div className="relative z-10">
+        <div className="container mx-auto px-6 py-16">
+          <div className="grid md:grid-cols-4 gap-8 mb-12">
+            {/* Church Info */}
+            <div className="md:col-span-2">
+              <h3 className="text-2xl font-bold text-white mb-4">
+                Misrak Addis Ababa Meserete Krestos Church
+              </h3>
+              <p className="text-slate-300 mb-6 leading-relaxed">
+                A welcoming community where faith, hope, and love come together. 
+                Join us in worship, fellowship, and service to our community.
+              </p>
+              <div className="space-y-2 text-slate-300">
+                <div className="flex items-center gap-3">
+                  <span className="text-blue-400">📍</span>
+                  <span>Addis Ababa, Ethiopia</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="text-green-400">📞</span>
+                  <span>+251 11 123 4567</span>
+                </div>
+                <div className="flex items-center gap-3">
+                  <span className="text-purple-400">✉️</span>
+                  <span>info@maamkc.org</span>
+                </div>
+              </div>
+            </div>
+            
+            {/* Quick Links */}
+            <div>
+              <h4 className="text-lg font-semibold text-white mb-4">Quick Links</h4>
+              <ul className="space-y-2">
+                <li><a href="/services" className="text-slate-300 hover:text-blue-400 transition-colors">Services</a></li>
+                <li><a href="/sermons" className="text-slate-300 hover:text-blue-400 transition-colors">Sermons</a></li>
+                <li><a href="/mission" className="text-slate-300 hover:text-blue-400 transition-colors">Our Mission</a></li>
+                <li><a href="/get-involved" className="text-slate-300 hover:text-blue-400 transition-colors">Get Involved</a></li>
+                <li><a href="/donate" className="text-slate-300 hover:text-blue-400 transition-colors">Donate</a></li>
+                <li><a href="/contact" className="text-slate-300 hover:text-blue-400 transition-colors">Contact</a></li>
+              </ul>
+            </div>
+            
+            {/* Service Times */}
+            <div>
+              <h4 className="text-lg font-semibold text-white mb-4">Service Times</h4>
+              <div className="space-y-3 text-slate-300">
+                <div>
+                  <div className="font-medium text-white">Sunday Worship</div>
+                  <div className="text-sm">10:00 AM</div>
+                </div>
+                <div>
+                  <div className="font-medium text-white">Bible Study</div>
+                  <div className="text-sm">Wednesday 7:00 PM</div>
+                </div>
+                <div>
+                  <div className="font-medium text-white">Youth Group</div>
+                  <div className="text-sm">Friday 6:00 PM</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          {/* Social Media & Copyright */}
+          <div className="border-t border-slate-700 pt-8">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+              <div className="text-slate-400 text-sm">
+                © {new Date().getFullYear()} Misrak Addis Ababa Meserete Krestos Church. All rights reserved.
+              </div>
+              
+              <div className="flex gap-4">
+                <a
+                  href="https://facebook.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  className="w-12 h-12 bg-slate-700/50 hover:bg-blue-600 rounded-xl flex items-center justify-center transition-all duration-300 group border border-slate-600 hover:border-blue-500 hover:shadow-lg hover:shadow-blue-500/25"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    className="text-slate-300 group-hover:text-white transition-colors"
+                  >
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                  </svg>
+                </a>
+                <a
+                  href="https://twitter.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitter"
+                  className="w-12 h-12 bg-slate-700/50 hover:bg-blue-400 rounded-xl flex items-center justify-center transition-all duration-300 group border border-slate-600 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-400/25"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    className="text-slate-300 group-hover:text-white transition-colors"
+                  >
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  className="w-12 h-12 bg-slate-700/50 hover:bg-gradient-to-br hover:from-purple-500 hover:to-pink-500 rounded-xl flex items-center justify-center transition-all duration-300 group border border-slate-600 hover:border-pink-500 hover:shadow-lg hover:shadow-pink-500/25"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    className="text-slate-300 group-hover:text-white transition-colors"
+                  >
+                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                  </svg>
+                </a>
+                <a
+                  href="https://youtube.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="YouTube"
+                  className="w-12 h-12 bg-slate-700/50 hover:bg-red-600 rounded-xl flex items-center justify-center transition-all duration-300 group border border-slate-600 hover:border-red-500 hover:shadow-lg hover:shadow-red-500/25"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                    className="text-slate-300 group-hover:text-white transition-colors"
+                  >
+                    <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
-        <div>© {new Date().getFullYear()} ChurchName. All rights reserved.</div>
       </div>
     </footer>
   );
