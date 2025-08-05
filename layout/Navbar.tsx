@@ -19,7 +19,7 @@ export function Navbar() {
   return (
     <nav className="w-full border-b bg-background fixed top-0 left-0 z-50">
       <div className="container mx-auto flex items-center py-4 gap-5">
-        <Link href="/" className="text-xl font-bold">ChurchName</Link>
+        <Link href="/" className="text-xl font-bold">MAAMKC</Link>
         <NavigationMenu>
           <NavigationMenuList>
             <NavigationMenuItem>
