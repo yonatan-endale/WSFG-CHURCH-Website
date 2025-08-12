@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 
 export function ContactSection() {
   return (
-    <SectionWrapper className="bg-gradient-to-b from-slate-50 to-white relative overflow-hidden">
+  <SectionWrapper className="bg-gradient-to-b from-background to-background relative overflow-hidden">
       {/* Background decorative elements */}
-      <div className="absolute top-0 right-0 w-80 h-80 bg-blue-100/30 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-64 h-64 bg-purple-100/20 rounded-full blur-3xl"></div>
+  <div className="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-0 left-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -16,60 +16,60 @@ export function ContactSection() {
         />
         
         <div className="max-w-5xl mx-auto">
-          <p className="text-center text-xl leading-relaxed text-slate-700 mb-12">
+          <p className="text-center text-xl leading-relaxed text-muted-foreground mb-12">
             Whether you&apos;re seeking prayer, have questions about faith, or want to learn more about our community, we&apos;d love to hear from you.
           </p>
           
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Contact Methods */}
-            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
-              <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center">
+            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">📧</span>
               </div>
-              <h3 className="text-xl font-semibold mb-2 text-slate-800">Email Us</h3>
-              <p className="text-slate-600 mb-4">Send us a message anytime</p>
-              <a href="mailto:contact@maamkc.org" className="text-blue-600 font-medium hover:text-blue-700 transition-colors">
+              <h3 className="text-xl font-semibold mb-2 text-foreground">Email Us</h3>
+              <p className="text-muted-foreground mb-4">Send us a message anytime</p>
+              <a href="mailto:contact@maamkc.org" className="text-primary font-medium hover:opacity-80 transition-colors">
                 contact@maamkc.org
               </a>
             </div>
             
-            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
-              <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-r from-green-500 to-emerald-600 rounded-full flex items-center justify-center">
+            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">📞</span>
               </div>
-              <h3 className="text-xl font-semibold mb-2 text-slate-800">Call Us</h3>
-              <p className="text-slate-600 mb-4">We&apos;re here to talk</p>
-              <a href="tel:+251111234567" className="text-green-600 font-medium hover:text-green-700 transition-colors">
+              <h3 className="text-xl font-semibold mb-2 text-foreground">Call Us</h3>
+              <p className="text-muted-foreground mb-4">We&apos;re here to talk</p>
+              <a href="tel:+251111234567" className="text-primary font-medium hover:opacity-80 transition-colors">
                 +251 11 123 4567
               </a>
             </div>
             
-            <div className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
-              <div className="w-16 h-16 mx-auto mb-4 bg-gradient-to-r from-purple-500 to-violet-600 rounded-full flex items-center justify-center">
+            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+              <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">🏠</span>
               </div>
-              <h3 className="text-xl font-semibold mb-2 text-slate-800">Visit Us</h3>
-              <p className="text-slate-600 mb-4">Come by our office</p>
-              <p className="text-purple-600 font-medium">
+              <h3 className="text-xl font-semibold mb-2 text-foreground">Visit Us</h3>
+              <p className="text-muted-foreground mb-4">Come by our office</p>
+              <p className="text-primary font-medium">
                 Mon-Fri: 9AM-5PM
               </p>
             </div>
           </div>
           
           {/* Prayer Request Section */}
-          <div className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-8 border border-blue-100 mb-12">
+          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-8 border border-primary/20 mb-12">
             <div className="text-center">
-              <div className="w-20 h-20 mx-auto mb-6 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-full flex items-center justify-center">
+              <div className="w-20 h-20 mx-auto mb-6 bg-primary rounded-full flex items-center justify-center text-primary-foreground">
                 <span className="text-3xl text-white">🙏</span>
               </div>
-              <h3 className="text-2xl font-bold text-slate-800 mb-4">Need Prayer?</h3>
-              <p className="text-lg text-slate-600 mb-6 max-w-2xl mx-auto">
+              <h3 className="text-2xl font-bold text-foreground mb-4">Need Prayer?</h3>
+              <p className="text-lg text-muted-foreground mb-6 max-w-2xl mx-auto">
                 Our prayer team is dedicated to lifting up your needs, concerns, and thanksgiving. 
                 Submit a prayer request and know that you are supported by our loving community.
               </p>
               <Button 
                 size="lg" 
-                className="bg-gradient-to-r from-blue-500 to-indigo-600 hover:from-blue-600 hover:to-indigo-700 text-white font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
+                className="bg-primary hover:opacity-90 text-primary-foreground font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <span className="mr-2">🤲</span>
                 Submit Prayer Request
@@ -79,17 +79,17 @@ export function ContactSection() {
           
           {/* Main CTA */}
           <div className="text-center">
-            <h3 className="text-2xl font-bold text-slate-800 mb-4">
+      <h3 className="text-2xl font-bold text-foreground mb-4">
               Ready to Connect?
             </h3>
-            <p className="text-lg text-slate-600 mb-8 max-w-2xl mx-auto">
+      <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
               Whether you&apos;re new to faith or looking for a church home, we&apos;d love to meet you and answer any questions you might have.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button 
                 asChild 
                 size="lg" 
-                className="bg-gradient-to-r from-slate-700 to-slate-800 hover:from-slate-800 hover:to-slate-900 text-white font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
+        className="bg-primary hover:opacity-90 text-primary-foreground font-semibold px-8 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <a href="/contact">
                   <span className="mr-2">💬</span>
@@ -100,7 +100,7 @@ export function ContactSection() {
                 asChild 
                 size="lg" 
                 variant="outline"
-                className="border-2 border-slate-300 text-slate-700 hover:bg-slate-50 font-semibold px-8 py-3 rounded-full transition-all duration-300"
+        className="border-2 border-border text-foreground hover:bg-muted font-semibold px-8 py-3 rounded-full transition-all duration-300"
               >
                 <a href="/services">
                   <span className="mr-2">📅</span>

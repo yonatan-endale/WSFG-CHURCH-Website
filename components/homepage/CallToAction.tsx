@@ -2,13 +2,13 @@ import { Button } from "@/components/ui/button";
 
 export function CallToAction() {
   return (
-    <section className="py-20 bg-gradient-to-br from-amber-200 via-yellow-100 to-orange-200 relative overflow-hidden">
+    <section className="py-20 bg-gradient-to-br from-primary/10 via-primary/5 to-primary/10 relative overflow-hidden">
       {/* Background decorative elements */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-white/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
-      <div className="absolute bottom-0 right-0 w-80 h-80 bg-amber-300/30 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+  <div className="absolute bottom-0 right-0 w-80 h-80 bg-primary/20 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
       
       <div className="container mx-auto px-6 relative z-10">
-        <div className="text-center text-slate-800 mb-12">
+  <div className="text-center text-foreground mb-12">
           <h2 className="text-4xl md:text-5xl font-bold mb-6">
             Ready to Join Our Family?
           </h2>
@@ -19,8 +19,8 @@ export function CallToAction() {
         
         <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
           {/* Left side - Map and location info */}
-          <div className="bg-white/95 backdrop-blur-sm rounded-2xl p-8 shadow-2xl">
-            <h3 className="text-2xl font-bold text-slate-800 mb-6 text-center">
+          <div className="bg-card/95 backdrop-blur-sm rounded-2xl p-8 shadow-2xl">
+            <h3 className="text-2xl font-bold text-foreground mb-6 text-center">
               Find Us Here
             </h3>
             
@@ -37,33 +37,33 @@ export function CallToAction() {
               ></iframe>
             </div>
             
-            <div className="space-y-3 text-slate-700">
+      <div className="space-y-3 text-foreground">
               <div className="flex items-center gap-3">
-                <span className="text-blue-600">📍</span>
+        <span className="text-primary">📍</span>
                 <span className="font-medium">Misrak Meseret Kiristos Church</span>
               </div>
               <div className="flex items-center gap-3">
-                <span className="text-green-600">🕐</span>
+        <span className="text-primary">🕐</span>
                 <span>Sunday Service: 10:00 AM</span>
               </div>
               <div className="flex items-center gap-3">
-                <span className="text-purple-600">📞</span>
+        <span className="text-primary">📞</span>
                 <span>+251 11 123 4567</span>
               </div>
             </div>
             
-            <Button className="w-full mt-6 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-medium py-3 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300">
+      <Button className="w-full mt-6 bg-primary hover:opacity-90 text-primary-foreground font-medium py-3 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300">
               <span className="mr-2">🗺️</span>
               Get Directions
             </Button>
           </div>
           
           {/* Right side - Visit planning */}
-          <div className="text-slate-800 space-y-8">
+          <div className="text-foreground space-y-8">
             <div>
               <h3 className="text-3xl font-bold mb-6">Plan Your Visit</h3>
               <div className="space-y-6">
-                <div className="bg-white/60 backdrop-blur-sm rounded-xl p-6 border border-amber-200/50 shadow-lg">
+                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-amber-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">👋</span>
@@ -75,7 +75,7 @@ export function CallToAction() {
                   </p>
                 </div>
                 
-                <div className="bg-white/60 backdrop-blur-sm rounded-xl p-6 border border-amber-200/50 shadow-lg">
+                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">👨‍👩‍👧‍👦</span>
@@ -87,7 +87,7 @@ export function CallToAction() {
                   </p>
                 </div>
                 
-                <div className="bg-white/60 backdrop-blur-sm rounded-xl p-6 border border-amber-200/50 shadow-lg">
+                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">💬</span>
@@ -101,10 +101,10 @@ export function CallToAction() {
               </div>
             </div>
             
-            <div className="flex flex-col sm:flex-row gap-4">
+      <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg" 
-                className="flex-1 bg-amber-600 text-white hover:bg-amber-700 font-semibold py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+        className="flex-1 bg-primary text-primary-foreground hover:opacity-90 font-semibold py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
               >
                 <span className="mr-2">📅</span>
                 Plan Your Visit
@@ -112,7 +112,7 @@ export function CallToAction() {
               <Button 
                 size="lg" 
                 variant="outline" 
-                className="flex-1 border-2 border-amber-600 text-amber-700 hover:bg-amber-600 hover:text-white font-semibold py-4 rounded-xl transition-all duration-300"
+        className="flex-1 border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-semibold py-4 rounded-xl transition-all duration-300"
               >
                 <span className="mr-2">💬</span>
                 Contact Us

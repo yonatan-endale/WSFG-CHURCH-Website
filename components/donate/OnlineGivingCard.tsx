@@ -2,23 +2,23 @@ import { Card, CardContent, CardTitle } from "@/components/ui/card";
 
 export function OnlineGivingCard() {
   return (
-    <Card className="group relative overflow-hidden bg-gradient-to-br from-blue-500/10 to-blue-600/20 backdrop-blur-sm hover:shadow-xl transition-all duration-300 hover:scale-105 border-2 border-blue-200">
+    <Card className="group relative overflow-hidden bg-gradient-to-br from-primary/10 to-primary/20 backdrop-blur-sm hover:shadow-xl transition-all duration-300 hover:scale-105 border-2 border-primary/30">
       <CardContent className="relative p-6 space-y-4">
-        <div className="w-12 h-12 rounded-xl bg-blue-500/20 flex items-center justify-center text-2xl backdrop-blur-sm border border-white/20">
+        <div className="w-12 h-12 rounded-xl bg-primary/20 flex items-center justify-center text-2xl backdrop-blur-sm border border-white/20">
           💳
         </div>
         
-        <CardTitle className="text-xl font-bold text-gray-800 group-hover:text-gray-900 transition-colors">
+        <CardTitle className="text-xl font-bold text-foreground group-hover:text-foreground transition-colors">
           Online Giving
         </CardTitle>
         
-        <p className="text-sm text-gray-600">
+        <p className="text-sm text-muted-foreground">
           Secure online donations with instant processing.
         </p>
         
         <a
           href="#"
-          className="inline-flex items-center gap-2 px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors text-sm font-medium"
+          className="inline-flex items-center gap-2 px-4 py-2 bg-primary text-primary-foreground rounded-lg hover:opacity-90 transition-colors text-sm font-medium"
         >
           <span>Donate Online</span>
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

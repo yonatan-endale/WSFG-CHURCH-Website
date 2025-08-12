@@ -159,11 +159,11 @@ function ParallaxCard({
 
 export function ParallaxCardSection() {
 	return (
-		<section className="py-16 bg-gradient-to-br from-slate-100 via-blue-50 to-indigo-100">
-			<h1 className="text-4xl font-bold text-center mb-4 text-slate-800">
+		<section className="py-16 bg-gradient-to-br from-background via-primary/5 to-primary/10">
+			<h1 className="text-4xl font-bold text-center mb-4 text-foreground">
 				Discover Your Faith Journey
 			</h1>
-			<p className="text-xl text-center mb-12 text-slate-600 max-w-2xl mx-auto">
+			<p className="text-xl text-center mb-12 text-muted-foreground max-w-2xl mx-auto">
 				Explore the many ways you can connect, grow, and serve in our church community
 			</p>
 			<div className="flex flex-wrap justify-center px-8">

@@ -3,13 +3,13 @@ import Image from "next/image";
 
 export function Hero() {
   return (
-    <div className="relative min-h-screen flex flex-col md:flex-row justify-center items-center bg-gradient-to-b from-slate-50 to-slate-100 overflow-hidden">
+    <div className="relative min-h-screen flex flex-col md:flex-row justify-center items-center bg-gradient-to-b from-background to-background overflow-hidden">
       {/* Main content */}
       <div className="text-center md:text-left z-10 px-6 max-w-2xl mx-auto md:mx-0 md:ml-16">
-        <h1 className="text-6xl md:text-7xl font-bold mb-8 text-slate-800 leading-tight">
+  <h1 className="text-6xl md:text-7xl font-bold mb-8 text-foreground leading-tight">
           Welcome to Our Church
         </h1>
-        <p className="text-xl md:text-2xl mb-12 text-slate-600 font-light leading-relaxed">
+  <p className="text-xl md:text-2xl mb-12 text-muted-foreground font-light leading-relaxed">
           Join us in worship, community, and service. Discover hope and belonging.
         </p>
         <div className="flex justify-center md:justify-start gap-6">

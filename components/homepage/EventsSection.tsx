@@ -47,10 +47,10 @@ export function EventsSection() {
   ];
 
   return (
-    <SectionWrapper className="bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50 relative overflow-hidden">
+  <SectionWrapper className="bg-gradient-to-br from-background via-primary/5 to-primary/10 relative overflow-hidden">
       {/* Background decorations */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-blue-200/20 rounded-full blur-3xl"></div>
-      <div className="absolute bottom-0 left-0 w-72 h-72 bg-purple-200/15 rounded-full blur-3xl"></div>
+  <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-0 left-0 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -67,42 +67,42 @@ export function EventsSection() {
               <div className={`h-1 bg-gradient-to-r ${event.color}`}></div>
               <CardContent className="p-6">
                 <div className="flex items-start gap-4 mb-4">
-                  <div className={`w-14 h-14 rounded-xl bg-gradient-to-r ${event.color} flex items-center justify-center text-white text-2xl shadow-lg flex-shrink-0`}>
+                  <div className={`w-14 h-14 rounded-xl bg-primary flex items-center justify-center text-primary-foreground text-2xl shadow-lg flex-shrink-0`}>
                     {event.icon}
                   </div>
                   <div className="flex-1">
                     <div className="flex items-center gap-2 mb-1">
-                      <span className={`px-2 py-1 text-xs font-medium rounded-full bg-gradient-to-r ${event.color} text-white`}>
+                      <span className={`px-2 py-1 text-xs font-medium rounded-full bg-primary text-primary-foreground`}>
                         {event.category}
                       </span>
                     </div>
-                    <CardTitle className="text-xl text-slate-800 group-hover:text-slate-900 transition-colors mb-2">
+                    <CardTitle className="text-xl text-foreground group-hover:text-foreground transition-colors mb-2">
                       {event.title}
                     </CardTitle>
                   </div>
                 </div>
                 
                 <div className="space-y-2 mb-4">
-                  <div className="flex items-center gap-2 text-slate-600">
+                  <div className="flex items-center gap-2 text-muted-foreground">
                     <span className="text-sm">📅</span>
                     <span className="text-sm font-medium">{event.date}</span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-600">
+                  <div className="flex items-center gap-2 text-muted-foreground">
                     <span className="text-sm">🕐</span>
                     <span className="text-sm">{event.time}</span>
                   </div>
-                  <div className="flex items-center gap-2 text-slate-600">
+                  <div className="flex items-center gap-2 text-muted-foreground">
                     <span className="text-sm">📍</span>
                     <span className="text-sm">{event.location}</span>
                   </div>
                 </div>
                 
-                <p className="text-slate-600 leading-relaxed group-hover:text-slate-700 transition-colors">
+                <p className="text-muted-foreground leading-relaxed group-hover:text-foreground/80 transition-colors">
                   {event.description}
                 </p>
                 
-                <div className="mt-4 pt-4 border-t border-slate-100">
-                  <button className={`text-sm font-medium bg-gradient-to-r ${event.color} bg-clip-text text-transparent hover:opacity-75 transition-opacity`}>
+                <div className="mt-4 pt-4 border-t border-border">
+                  <button className={`text-sm font-medium text-primary hover:opacity-75 transition-opacity`}>
                     Learn More →
                   </button>
                 </div>
@@ -113,16 +113,16 @@ export function EventsSection() {
         
         <div className="text-center mt-12">
           <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-white/30 max-w-2xl mx-auto">
-            <h3 className="text-2xl font-bold text-slate-800 mb-4">Stay Connected</h3>
-            <p className="text-slate-600 mb-6">
+            <h3 className="text-2xl font-bold text-foreground mb-4">Stay Connected</h3>
+            <p className="text-muted-foreground mb-6">
               Never miss an event! Subscribe to our newsletter for the latest updates on church activities and special services.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 justify-center">
-              <div className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-500 to-indigo-600 text-white rounded-full shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer">
+              <div className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground rounded-full shadow-lg hover:shadow-xl transition-all duration-300 cursor-pointer">
                 <span>📬</span>
                 <span className="font-medium">Subscribe to Newsletter</span>
               </div>
-              <div className="inline-flex items-center gap-2 px-6 py-3 border-2 border-slate-300 text-slate-700 rounded-full hover:bg-slate-50 transition-all duration-300 cursor-pointer">
+              <div className="inline-flex items-center gap-2 px-6 py-3 border-2 border-border text-foreground rounded-full hover:bg-muted transition-all duration-300 cursor-pointer">
                 <span>📅</span>
                 <span className="font-medium">View Full Calendar</span>
               </div>
