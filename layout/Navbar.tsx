@@ -22,7 +22,7 @@ const components = [
 export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
-    <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50">
+    <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50 px-4">
       <div className="container mx-auto flex items-center justify-between py-4 gap-5">
         <Link href="/" className="text-xl font-bold tracking-tight">MAAMKC</Link>
         {/* Desktop */}
