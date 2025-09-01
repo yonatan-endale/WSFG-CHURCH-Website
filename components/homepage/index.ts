@@ -6,3 +6,4 @@ export * from "./ContactSection";
 export * from "./WelcomeSection";
 export * from "./EventsSection";
 export * from "./ParallaxCardSection";
+export { default as LightRays } from "@/components/effects/LightRays";
