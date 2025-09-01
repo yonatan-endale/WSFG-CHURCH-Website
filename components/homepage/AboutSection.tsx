@@ -3,10 +3,10 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function AboutSection() {
   return (
-    <SectionWrapper className="bg-gradient-to-r from-background to-background relative">
+    <SectionWrapper className="relative">
       {/* Decorative elements */}
-  <div className="absolute top-10 right-10 w-32 h-32 bg-primary/10 rounded-full blur-2xl"></div>
-  <div className="absolute bottom-10 left-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute top-1/3 right-1/3 w-32 h-32 bg-primary/8 rounded-full blur-2xl"></div>
+  <div className="absolute bottom-1/4 left-1/4 w-40 h-40 bg-primary/6 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -48,22 +48,22 @@ export function AboutSection() {
             
             {/* Right side - Stats/Features */}
             <div className="grid grid-cols-2 gap-6">
-              <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-xl shadow-md border border-white/30">
+              <div className="text-center p-6 backdrop-blur-sm rounded-xl shadow-md border border-white/10">
                 <div className="text-3xl font-bold text-primary mb-2">500+</div>
                 <div className="text-sm text-muted-foreground font-medium">Members</div>
               </div>
               
-              <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-xl shadow-md border border-white/30">
+              <div className="text-center p-6 backdrop-blur-sm rounded-xl shadow-md border border-white/10">
                 <div className="text-3xl font-bold text-primary mb-2">25+</div>
                 <div className="text-sm text-muted-foreground font-medium">Years Serving</div>
               </div>
               
-              <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-xl shadow-md border border-white/30">
+              <div className="text-center p-6 backdrop-blur-sm rounded-xl shadow-md border border-white/10">
                 <div className="text-3xl font-bold text-primary mb-2">50+</div>
                 <div className="text-sm text-muted-foreground font-medium">Programs</div>
               </div>
               
-              <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-xl shadow-md border border-white/30">
+              <div className="text-center p-6 backdrop-blur-sm rounded-xl shadow-md border border-white/10">
                 <div className="text-3xl font-bold text-primary mb-2">∞</div>
                 <div className="text-sm text-muted-foreground font-medium">Love Shared</div>
               </div>

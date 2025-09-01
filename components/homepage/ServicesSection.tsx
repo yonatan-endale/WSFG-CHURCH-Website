@@ -35,10 +35,10 @@ export function ServicesSection() {
   ];
 
   return (
-  <SectionWrapper className="bg-gradient-to-b from-background to-background relative overflow-hidden">
+  <SectionWrapper className="relative overflow-hidden">
       {/* Background decorations */}
-  <div className="absolute top-0 left-1/4 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
-  <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute top-1/4 left-1/3 w-64 h-64 bg-primary/8 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-1/3 right-1/3 w-80 h-80 bg-primary/6 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -50,7 +50,7 @@ export function ServicesSection() {
           {services.map((service) => (
     <Card 
               key={service.title} 
-              className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-0 bg-white/80 backdrop-blur-sm overflow-hidden"
+              className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-2 border-0 backdrop-blur-sm overflow-hidden"
             >
               <div className={`h-2 bg-gradient-to-r ${service.color}`}></div>
               <CardContent className="p-6">

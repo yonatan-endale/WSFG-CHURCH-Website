@@ -2,33 +2,28 @@ import { DonateInfo } from "@/components/donate";
 import { Button } from "@/components/ui/button";
 import { SectionHeader } from "@/components/ui/SectionHeader";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
+import { PageHero } from "@/components/ui/PageHero";
 
 export default function DonatePage() {
   return (
     <main className="min-h-screen bg-background">
-      {/* Hero Section */}
-      <section className="relative overflow-hidden bg-primary text-primary-foreground">
-        {/* Background decorative elements */}
-        <div className="absolute top-0 left-0 w-96 h-96 bg-primary-foreground/10 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2" />
-        <div className="absolute bottom-0 right-0 w-80 h-80 bg-primary-foreground/10 rounded-full blur-3xl translate-x-1/3 translate-y-1/3" />
-
-        <div className="relative z-10 container mx-auto px-6 py-20">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-6xl font-bold mb-6">Give with a Grateful Heart</h1>
-            <p className="text-xl md:text-2xl/relaxed opacity-90">
-              Your generous contributions help us serve our community and spread God&apos;s love
-            </p>
-            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-              <Button asChild size="lg" className="text-lg px-8 py-4 rounded-xl">
-                <a href="#donation-methods">Donate Now</a>
-              </Button>
-              <Button asChild size="lg" variant="outline" className="text-lg px-8 py-4 rounded-xl bg-transparent text-primary-foreground border-primary-foreground/60 hover:bg-primary-foreground/10">
-                <a href="/contact">Contact Us</a>
-              </Button>
-            </div>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title="Give with a Grateful Heart"
+        subtitle="Your generous contributions help us serve our community and spread God's love"
+        badge={{ text: "SUPPORT THE MISSION", icon: <span>💝</span> }}
+      >
+        <Button asChild size="lg" className="text-lg px-8 py-4 rounded-xl">
+          <a href="#donation-methods">Donate Now</a>
+        </Button>
+        <Button
+          asChild
+          size="lg"
+          variant="outline"
+          className="text-lg px-8 py-4 rounded-xl bg-transparent text-primary-foreground border-primary-foreground/60 hover:bg-primary-foreground/10"
+        >
+          <a href="/contact">Contact Us</a>
+        </Button>
+      </PageHero>
 
       {/* Impact Section */}
       <SectionWrapper>

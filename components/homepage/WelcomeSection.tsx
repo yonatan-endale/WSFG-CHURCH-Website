@@ -3,10 +3,10 @@ import { SectionHeader } from "@/components/ui/SectionHeader";
 
 export function WelcomeSection() {
   return (
-    <SectionWrapper className="bg-gradient-to-br from-primary/5 via-primary/10 to-primary/5 relative overflow-hidden">
+    <SectionWrapper className="relative overflow-hidden">
       {/* Decorative background elements */}
-  <div className="absolute top-0 left-0 w-72 h-72 bg-primary/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
-  <div className="absolute bottom-0 right-0 w-96 h-96 bg-primary/15 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+  <div className="absolute top-1/4 left-1/3 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-1/3 right-1/4 w-96 h-96 bg-primary/8 rounded-full blur-3xl"></div>
 
       <div className="relative z-10">
         <SectionHeader
@@ -22,7 +22,7 @@ export function WelcomeSection() {
           </p>
 
           <div className="grid md:grid-cols-3 gap-8 mt-12">
-            <div className="text-center p-6 bg-card/70 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
                 <span className="text-2xl">🙏</span>
               </div>
@@ -30,7 +30,7 @@ export function WelcomeSection() {
               <p className="text-muted-foreground">Join us in meaningful worship services that inspire and uplift.</p>
             </div>
 
-            <div className="text-center p-6 bg-card/70 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
                 <span className="text-2xl">🤝</span>
               </div>
@@ -38,7 +38,7 @@ export function WelcomeSection() {
               <p className="text-muted-foreground">Build lasting friendships and connections with fellow believers.</p>
             </div>
 
-            <div className="text-center p-6 bg-card/70 backdrop-blur-sm rounded-2xl shadow-lg border border-white/20">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary/10 rounded-full flex items-center justify-center">
                 <span className="text-2xl">❤️</span>
               </div>

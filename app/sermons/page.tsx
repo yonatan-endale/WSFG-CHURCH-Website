@@ -1,4 +1,5 @@
 import { SermonVideo } from "@/components/sermons";
+import { PageHero } from "@/components/ui/PageHero";
 
 const categorizedSermons = {
   "Sunday Sermons": [
@@ -20,25 +21,18 @@ const categorizedSermons = {
 export default function SermonsPage() {
   return (
     <main className="min-h-screen bg-gradient-to-br from-blue-50 to-indigo-100">
-      {/* Hero Section */}
-      <div className="bg-gradient-to-r from-primary to-primary/80 text-white py-16">
-        <div className="container mx-auto text-center px-4">
-          <div className="inline-flex items-center gap-2 bg-primary/20 rounded-full px-4 py-2 mb-4">
+      <PageHero
+        title="Sermons & Messages"
+        subtitle="Watch our latest sermons and be inspired by God's word. Join us on our spiritual journey of faith and growth."
+        badge={{
+          text: "WATCH & LEARN",
+          icon: (
             <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
               <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
-            <span className="text-sm font-medium">WATCH & LEARN</span>
-          </div>
-
-          <h1 className="text-4xl md:text-5xl font-bold mb-4">
-            Sermons & Messages
-          </h1>
-
-          <p className="text-xl text-blue-100 max-w-2xl mx-auto">
-            Watch our latest sermons and be inspired by God&apos;s word. Join us on our spiritual journey of faith and growth.
-          </p>
-        </div>
-      </div>
+          ),
+        }}
+      />
 
       {/* Sermons Content */}
       <div className="container mx-auto py-12 px-4 max-w-7xl">

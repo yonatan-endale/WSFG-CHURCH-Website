@@ -3,7 +3,13 @@ import Image from "next/image";
 
 export function Hero() {
   return (
-    <div className="relative min-h-screen flex flex-col md:flex-row justify-center items-center bg-gradient-to-b from-background to-background overflow-hidden">
+    <div className="relative min-h-screen flex flex-col md:flex-row justify-center items-center overflow-hidden">
+      {/* Subtle decorative background elements (non-corner) */}
+      <div className="pointer-events-none absolute inset-0">
+        <div className="absolute top-1/3 left-1/4 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
+        <div className="absolute top-1/2 right-1/4 w-96 h-96 bg-primary/5 rounded-full blur-3xl" />
+        <div className="absolute -z-10 top-1/4 right-1/3 w-64 h-64 bg-primary/8 rounded-full blur-2xl" />
+      </div>
       {/* Main content */}
       <div className="text-center md:text-left z-10 px-6 max-w-2xl mx-auto md:mx-0 md:ml-16">
   <h1 className="text-6xl md:text-7xl font-bold mb-8 text-foreground leading-tight">
@@ -23,7 +29,7 @@ export function Hero() {
       </div>
       
       {/* 3D Cross positioned on the right */}
-      <div className="w-1/2">
+      <div className="w-1/2 relative z-10">
         <div className="relative">
           <Image
             src="/cross.png"

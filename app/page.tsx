@@ -2,7 +2,7 @@ import { Hero, CallToAction, AboutSection, ServicesSection, ContactSection, Welc
 
 export default function Home() {
   return (
-    <>
+    <div className="bg-gradient-to-br from-background via-primary/5 to-primary/10 min-h-screen">
       <Hero />
       <WelcomeSection />
       <AboutSection />
@@ -11,6 +11,6 @@ export default function Home() {
       <ParallaxCardSection />
       <CallToAction />
       <ContactSection />
-    </>
+    </div>
   );
 }

@@ -38,8 +38,9 @@ export function ServiceCard({
 
   return (
   <Card className={`group relative overflow-hidden bg-gradient-to-br ${colorClasses[color as keyof typeof colorClasses]} backdrop-blur-sm hover:shadow-xl transition-all duration-300 hover:scale-105 border-2`}>
-      {/* Background decorative element */}
-      <div className="absolute top-0 right-0 w-24 h-24 bg-white/5 rounded-full blur-xl transform translate-x-8 -translate-y-8"></div>
+      {/* Background decorative elements (non-corner) */}
+      <div className="absolute top-1/3 left-1/4 w-40 h-40 bg-white/5 rounded-full blur-2xl" />
+      <div className="absolute bottom-1/4 right-1/4 w-32 h-32 bg-white/5 rounded-full blur-xl" />
       
       <CardContent className="relative p-6 space-y-4">
         {/* Icon */}

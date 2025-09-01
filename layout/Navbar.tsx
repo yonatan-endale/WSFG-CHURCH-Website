@@ -23,12 +23,12 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
     <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50 px-4">
-      <div className="container mx-auto flex items-center justify-between py-4 gap-5">
+      <div className="container mx-auto flex items-center py-4 gap-12">
         <Link href="/" className="text-xl font-bold tracking-tight">MAAMKC</Link>
         {/* Desktop */}
-        <div className="hidden md:block">
+        <div className="hidden md:block flex-1">
           <NavigationMenu>
-            <NavigationMenuList>
+            <NavigationMenuList className="justify-start">
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Explore</NavigationMenuTrigger>
                 <NavigationMenuContent className="overflow-hidden">
@@ -57,6 +57,11 @@ export function Navbar() {
               </NavigationMenuItem>
               <NavigationMenuItem>
                 <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                  <Link href="/gallery">Gallery</Link>
+                </NavigationMenuLink>
+              </NavigationMenuItem>
+              <NavigationMenuItem>
+                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
                   <Link href="/donate">Donate</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
@@ -68,6 +73,9 @@ export function Navbar() {
             </NavigationMenuList>
           </NavigationMenu>
         </div>
+
+        {/* Spacer to push mobile button to the right */}
+        <div className="flex-1 md:hidden"></div>
 
         {/* Mobile Sheet Trigger */}
         <Dialog.Root open={open} onOpenChange={setOpen}>
@@ -105,6 +113,7 @@ export function Navbar() {
                 ))}
                 <div className="h-px bg-border my-3" />
                 <MobileLink href="/sermons" onClick={() => setOpen(false)}>Sermons</MobileLink>
+                <MobileLink href="/gallery" onClick={() => setOpen(false)}>Gallery</MobileLink>
                 <MobileLink href="/donate" onClick={() => setOpen(false)}>Donate</MobileLink>
                 <MobileLink href="/contact" onClick={() => setOpen(false)}>Contact</MobileLink>
               </nav>

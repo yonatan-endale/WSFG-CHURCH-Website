@@ -4,10 +4,10 @@ import { Button } from "@/components/ui/button";
 
 export function ContactSection() {
   return (
-  <SectionWrapper className="bg-gradient-to-b from-background to-background relative overflow-hidden">
+  <SectionWrapper className="relative overflow-hidden">
       {/* Background decorative elements */}
-  <div className="absolute top-0 right-0 w-80 h-80 bg-primary/10 rounded-full blur-3xl"></div>
-  <div className="absolute bottom-0 left-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute top-1/3 right-1/3 w-80 h-80 bg-primary/8 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-1/4 left-1/4 w-64 h-64 bg-primary/6 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -22,7 +22,7 @@ export function ContactSection() {
           
           <div className="grid md:grid-cols-3 gap-8 mb-12">
             {/* Contact Methods */}
-            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 hover:shadow-xl transition-all duration-300">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">📧</span>
               </div>
@@ -33,7 +33,7 @@ export function ContactSection() {
               </a>
             </div>
             
-            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 hover:shadow-xl transition-all duration-300">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">📞</span>
               </div>
@@ -44,7 +44,7 @@ export function ContactSection() {
               </a>
             </div>
             
-            <div className="text-center p-6 bg-card/80 backdrop-blur-sm rounded-2xl shadow-lg border border-white/30 hover:shadow-xl transition-all duration-300">
+            <div className="text-center p-6 backdrop-blur-sm rounded-2xl shadow-lg border border-white/10 hover:shadow-xl transition-all duration-300">
               <div className="w-16 h-16 mx-auto mb-4 bg-primary rounded-full flex items-center justify-center">
                 <span className="text-2xl text-white">🏠</span>
               </div>
@@ -57,7 +57,7 @@ export function ContactSection() {
           </div>
           
           {/* Prayer Request Section */}
-          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-8 border border-primary/20 mb-12">
+          <div className="bg-gradient-to-r from-primary/5 to-primary/10 rounded-2xl p-8 border border-primary/10 mb-12">
             <div className="text-center">
               <div className="w-20 h-20 mx-auto mb-6 bg-primary rounded-full flex items-center justify-center text-primary-foreground">
                 <span className="text-3xl text-white">🙏</span>

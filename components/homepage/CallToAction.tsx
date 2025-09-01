@@ -2,10 +2,10 @@ import { Button } from "@/components/ui/button";
 
 export function CallToAction() {
   return (
-    <section className="py-20 bg-gradient-to-br from-primary/10 via-primary/5 to-primary/10 relative overflow-hidden">
+    <section className="py-20 relative overflow-hidden">
       {/* Background decorative elements */}
-      <div className="absolute top-0 left-0 w-96 h-96 bg-white/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2"></div>
-  <div className="absolute bottom-0 right-0 w-80 h-80 bg-primary/20 rounded-full blur-3xl translate-x-1/3 translate-y-1/3"></div>
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-1/3 right-1/3 w-80 h-80 bg-primary/8 rounded-full blur-3xl"></div>
       
       <div className="container mx-auto px-6 relative z-10">
   <div className="text-center text-foreground mb-12">
@@ -19,7 +19,7 @@ export function CallToAction() {
         
         <div className="grid lg:grid-cols-2 gap-12 items-center max-w-6xl mx-auto">
           {/* Left side - Map and location info */}
-          <div className="bg-card/95 backdrop-blur-sm rounded-2xl p-8 shadow-2xl">
+          <div className="backdrop-blur-sm rounded-2xl p-8 shadow-2xl">
             <h3 className="text-2xl font-bold text-foreground mb-6 text-center">
               Find Us Here
             </h3>
@@ -63,7 +63,7 @@ export function CallToAction() {
             <div>
               <h3 className="text-3xl font-bold mb-6">Plan Your Visit</h3>
               <div className="space-y-6">
-                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
+                <div className="backdrop-blur-sm rounded-xl p-6 border border-primary/10 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-amber-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">👋</span>
@@ -75,7 +75,7 @@ export function CallToAction() {
                   </p>
                 </div>
                 
-                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
+                <div className="backdrop-blur-sm rounded-xl p-6 border border-primary/10 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-green-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">👨‍👩‍👧‍👦</span>
@@ -87,7 +87,7 @@ export function CallToAction() {
                   </p>
                 </div>
                 
-                <div className="bg-card/60 backdrop-blur-sm rounded-xl p-6 border border-primary/20 shadow-lg">
+                <div className="backdrop-blur-sm rounded-xl p-6 border border-primary/10 shadow-lg">
                   <div className="flex items-center gap-4 mb-3">
                     <div className="w-12 h-12 bg-purple-500/20 rounded-full flex items-center justify-center">
                       <span className="text-2xl">💬</span>

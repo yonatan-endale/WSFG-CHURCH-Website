@@ -47,10 +47,10 @@ export function EventsSection() {
   ];
 
   return (
-  <SectionWrapper className="bg-gradient-to-br from-background via-primary/5 to-primary/10 relative overflow-hidden">
+  <SectionWrapper className="relative overflow-hidden">
       {/* Background decorations */}
-  <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
-  <div className="absolute bottom-0 left-0 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+  <div className="absolute top-1/3 right-1/4 w-96 h-96 bg-primary/8 rounded-full blur-3xl"></div>
+  <div className="absolute bottom-1/4 left-1/3 w-72 h-72 bg-primary/6 rounded-full blur-3xl"></div>
       
       <div className="relative z-10">
         <SectionHeader 
@@ -62,7 +62,7 @@ export function EventsSection() {
           {events.map((event) => (
             <Card 
               key={event.title} 
-              className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 border-0 bg-white/90 backdrop-blur-sm overflow-hidden"
+              className="group hover:shadow-2xl transition-all duration-300 hover:-translate-y-1 border-0 backdrop-blur-sm overflow-hidden"
             >
               <div className={`h-1 bg-gradient-to-r ${event.color}`}></div>
               <CardContent className="p-6">
@@ -112,7 +112,7 @@ export function EventsSection() {
         </div>
         
         <div className="text-center mt-12">
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-white/30 max-w-2xl mx-auto">
+          <div className="backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-white/10 max-w-2xl mx-auto">
             <h3 className="text-2xl font-bold text-foreground mb-4">Stay Connected</h3>
             <p className="text-muted-foreground mb-6">
               Never miss an event! Subscribe to our newsletter for the latest updates on church activities and special services.
