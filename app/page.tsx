@@ -1,16 +1,29 @@
-import { Hero, CallToAction, AboutSection, ServicesSection, ContactSection, WelcomeSection, EventsSection, ParallaxCardSection } from "@/components/homepage";
+import {
+  AboutSection,
+  ContactSection,
+  FAQSection,
+  Footer,
+  Hero,
+  PrayerRequestSection,
+  SermonsSection,
+  ServicesSection,
+  StatsSection,
+  TestimonialsSection
+} from "@/components/home";
 
 export default function Home() {
   return (
-    <div className="bg-gradient-to-br from-background via-primary/5 to-primary/10 min-h-screen">
+    <div className="min-h-screen bg-church-light">
       <Hero />
-      <WelcomeSection />
       <AboutSection />
+      <StatsSection />
       <ServicesSection />
-      <EventsSection />
-      <ParallaxCardSection />
-      <CallToAction />
+      <SermonsSection />
+      <TestimonialsSection />
+      <FAQSection />
       <ContactSection />
+      <PrayerRequestSection />
+      <Footer />
     </div>
   );
 }
