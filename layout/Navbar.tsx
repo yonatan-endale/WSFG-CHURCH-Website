@@ -1,5 +1,6 @@
 'use client';
 
+import { Button } from "@/components/ui/button";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -9,9 +10,9 @@ import {
   NavigationMenuTrigger,
   navigationMenuTriggerStyle,
 } from "@/components/ui/navigation-menu";
+import * as Dialog from '@radix-ui/react-dialog';
 import Link from "next/link";
 import { useState } from "react";
-import * as Dialog from '@radix-ui/react-dialog';
 
 const components = [
   { title: "Mission", href: "/mission", description: "Explore our worship Mission and community events." },
@@ -23,12 +24,14 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
     <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50 px-4">
-      <div className="container mx-auto flex items-center py-4 gap-12">
+      <div className="max-w-7xl mx-auto flex items-center justify-between py-4">
+        {/* Logo */}
         <Link href="/" className="text-xl font-bold tracking-tight">MAAMKC</Link>
-        {/* Desktop */}
-        <div className="hidden md:block flex-1">
+        
+        {/* Desktop Navigation - Centered */}
+        <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2">
           <NavigationMenu>
-            <NavigationMenuList className="justify-start">
+            <NavigationMenuList>
               <NavigationMenuItem>
                 <NavigationMenuTrigger>Explore</NavigationMenuTrigger>
                 <NavigationMenuContent className="overflow-hidden">
@@ -74,8 +77,12 @@ export function Navbar() {
           </NavigationMenu>
         </div>
 
-        {/* Spacer to push mobile button to the right */}
-        <div className="flex-1 md:hidden"></div>
+        {/* CTA Button - Right side */}
+        <div className="hidden md:flex items-center">
+          <Button className="bg-church-light text-black hover:bg-gray-200 rounded-full px-6">
+            Let&apos;s chat 👋
+          </Button>
+        </div>
 
         {/* Mobile Sheet Trigger */}
         <Dialog.Root open={open} onOpenChange={setOpen}>
