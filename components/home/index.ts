@@ -8,4 +8,3 @@ export { default as TestimonialsSection } from './TestimonialsSection';
 export { default as FAQSection } from './FAQSection';
 export { default as ContactSection } from './ContactSection';
 export { default as PrayerRequestSection } from './PrayerRequestSection';
-export { default as Footer } from './Footer';

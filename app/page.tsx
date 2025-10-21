@@ -2,7 +2,6 @@ import {
   AboutSection,
   ContactSection,
   FAQSection,
-  Footer,
   Hero,
   PrayerRequestSection,
   SermonsSection,
@@ -23,7 +22,6 @@ export default function Home() {
       <FAQSection />
       <ContactSection />
       <PrayerRequestSection />
-      <Footer />
     </div>
   );
 }
