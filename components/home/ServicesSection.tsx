@@ -33,9 +33,9 @@ export default function ServicesSection() {
   ];
 
   return (
-    <section className="bg-white rounded-[2rem] mx-4 my-8 p-8 md:p-16">
+    <section className="bg-white rounded-[2rem] mx-20 my-8 p-16 pt-24">
       <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-16 gap-8">
+        <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-24 gap-8">
           <div className="flex items-center space-x-4">
             <div className="w-2 h-2 bg-black rounded-full"></div>
             <span className="text-black font-medium">Our Services</span>

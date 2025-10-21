@@ -1,11 +1,11 @@
 "use client";
 
 import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from "@/components/ui/accordion";
+  CustomAccordion,
+  CustomAccordionContent,
+  CustomAccordionItem,
+  CustomAccordionTrigger,
+} from "@/components/shared/CustomAccordion";
 
 export default function FAQSection() {
   const faqs = [
@@ -36,7 +36,7 @@ export default function FAQSection() {
   ];
 
   return (
-    <section className="bg-white rounded-t-[2rem] mx-4 md:mx-20 mt-8 p-8 md:p-16">
+    <section className="bg-white rounded-b-[3rem] md:px-34 mt-8 p-8 md:p-16 mb-32">
       <div className="">
         {/* Top-left badge */}
         <div className="flex items-center space-x-3 mb-12 md:pl-10">
@@ -53,40 +53,40 @@ export default function FAQSection() {
         <div className="md:px-10">
           <div className="grid md:grid-cols-2 gap-6">
             {/* Left Column */}
-            <Accordion type="single" collapsible className="w-full space-y-4">
+            <CustomAccordion type="single" collapsible className="w-full space-y-4">
               {faqs.slice(0, 3).map((faq, index) => (
-                <AccordionItem 
+                <CustomAccordionItem 
                   key={index} 
                   value={`item-${index}`}
                   className="border border-gray-200 rounded-lg px-6 hover:border-gray-300 transition-colors"
                 >
-                  <AccordionTrigger className="text-left text-base md:text-lg font-medium text-black hover:no-underline">
+                  <CustomAccordionTrigger className="text-left text-base md:text-lg font-medium text-black hover:no-underline">
                     {faq.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-gray-600 text-sm md:text-base">
+                  </CustomAccordionTrigger>
+                  <CustomAccordionContent className="text-gray-600 text-sm md:text-base">
                     {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
+                  </CustomAccordionContent>
+                </CustomAccordionItem>
               ))}
-            </Accordion>
+            </CustomAccordion>
 
             {/* Right Column */}
-            <Accordion type="single" collapsible className="w-full space-y-4">
+            <CustomAccordion type="single" collapsible className="w-full space-y-4">
               {faqs.slice(3, 6).map((faq, index) => (
-                <AccordionItem 
+                <CustomAccordionItem 
                   key={index + 3} 
                   value={`item-${index + 3}`}
                   className="border border-gray-200 rounded-lg px-6 hover:border-gray-300 transition-colors"
                 >
-                  <AccordionTrigger className="text-left text-base md:text-lg font-medium text-black hover:no-underline">
+                  <CustomAccordionTrigger className="text-left text-base md:text-lg font-medium text-black hover:no-underline">
                     {faq.question}
-                  </AccordionTrigger>
-                  <AccordionContent className="text-gray-600 text-sm md:text-base">
+                  </CustomAccordionTrigger>
+                  <CustomAccordionContent className="text-gray-600 text-sm md:text-base">
                     {faq.answer}
-                  </AccordionContent>
-                </AccordionItem>
+                  </CustomAccordionContent>
+                </CustomAccordionItem>
               ))}
-            </Accordion>
+            </CustomAccordion>
           </div>
         </div>
       </div>

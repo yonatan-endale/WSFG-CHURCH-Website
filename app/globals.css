@@ -56,7 +56,7 @@
 :root {
   --radius: 0.625rem;
   /* Base surface & text */
-  --background: #f1fafe; /* primary 6 */
+  --background: #e8e8e8; /* lighter gray */
   --foreground: #0e2333; /* primary 1 */
 
   /* Cards & popovers */

@@ -7,7 +7,7 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="max-w-7xl mx-auto px-6 py-16">
+    <section className="px-20 py-16">
       <div className="flex items-center space-x-4 mb-8">
         <div className="w-2 h-2 bg-black rounded-full"></div>
         <span className="text-black font-medium">Our Church in Numbers</span>
@@ -15,11 +15,14 @@ export default function StatsSection() {
       
       <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
         {stats.map((stat, index) => (
-          <div key={index} className="bg-white rounded-2xl p-6 space-y-4">
-            <h3 className="text-5xl font-medium text-black">{stat.number}</h3>
-            <div className="space-y-2">
-              <h4 className="text-lg font-semibold text-black">{stat.title}</h4>
-              <p className="text-sm text-black leading-relaxed">{stat.description}</p>
+          <div
+            key={index}
+            className="bg-white rounded-2xl px-8 py-12 shadow-sm flex flex-col min-h-[24rem] md:min-h-[30rem]"
+          >
+            <h3 className="text-5xl md:text-7xl font-semibold text-black">{stat.number}</h3>
+            <div className="mt-auto pt-4">
+              <h4 className="text-xl font-semibold text-black">{stat.title}</h4>
+              <p className="text-lg text-black leading-relaxed mt-2">{stat.description}</p>
             </div>
           </div>
         ))}

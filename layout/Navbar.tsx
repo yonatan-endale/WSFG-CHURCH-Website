@@ -12,6 +12,7 @@ import {
 } from "@/components/ui/navigation-menu";
 import * as Dialog from '@radix-ui/react-dialog';
 import Link from "next/link";
+import Image from "next/image";
 import { useState } from "react";
 
 const components = [
@@ -24,9 +25,17 @@ export function Navbar() {
   const [open, setOpen] = useState(false);
   return (
     <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50 px-4">
-      <div className="max-w-7xl mx-auto flex items-center justify-between py-4">
-        {/* Logo */}
-        <Link href="/" className="text-xl font-bold tracking-tight">MAAMKC</Link>
+      <div className="max-w-7xl mx-auto flex items-center justify-between relative py-2">
+        {/* Logo - Left side */}
+        <Link href="/" className="flex items-center">
+          <Image 
+            src="/wide_logo.png" 
+            alt="MAAMKC Logo" 
+            width={500} 
+            height={100}
+            className="h-12 w-auto"
+          />
+        </Link>
         
         {/* Desktop Navigation - Centered */}
         <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2">
@@ -77,12 +86,12 @@ export function Navbar() {
           </NavigationMenu>
         </div>
 
-        {/* CTA Button - Right side */}
-        <div className="hidden md:flex items-center">
-          <Button className="bg-church-light text-black hover:bg-gray-200 rounded-full px-6">
-            Let&apos;s chat 👋
+        {/* Donate Button - Right side */}
+        <Link href="/donate" className="hidden md:flex items-center cursor-pointer">
+          <Button className="bg-church-primary text-black hover:bg-church-secondary rounded-full px-8 py-6 cursor-pointer">
+            Donate
           </Button>
-        </div>
+        </Link>
 
         {/* Mobile Sheet Trigger */}
         <Dialog.Root open={open} onOpenChange={setOpen}>

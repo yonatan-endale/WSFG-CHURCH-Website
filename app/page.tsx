@@ -12,7 +12,7 @@ import {
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-church-light">
+    <div className="min-h-screen bg-background">
       <Hero />
       <AboutSection />
       <StatsSection />
