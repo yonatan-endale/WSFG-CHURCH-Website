@@ -4,7 +4,7 @@ import { Textarea } from "@/components/ui/textarea";
 
 export default function PrayerRequestSection() {
   return (
-    <section className="bg-white rounded-[2rem] mx-20 my-8 p-16 mb-24">
+    <section className="bg-white rounded-[2rem] mx-15 my-8 p-15 mb-24">
       <div className="">
         {/* Top-left badge */}
         <div className="flex items-center space-x-3 mb-12 pl-10">

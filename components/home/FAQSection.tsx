@@ -36,7 +36,7 @@ export default function FAQSection() {
   ];
 
   return (
-    <section className="bg-white rounded-b-[3rem] md:px-34 mt-8 p-8 md:p-16 mb-32">
+    <section className="bg-white rounded-b-[3rem] md:px-15 mt-8 p-8 md:p-16 mb-32">
       <div className="">
         {/* Top-left badge */}
         <div className="flex items-center space-x-3 mb-12 md:pl-10">

@@ -13,7 +13,7 @@ import {
 import * as Dialog from '@radix-ui/react-dialog';
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 const components = [
   { title: "Mission", href: "/mission", description: "Explore our worship Mission and community events." },
@@ -23,17 +23,36 @@ const components = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 10) {
+        setScrolled(true);
+      } else {
+        setScrolled(false);
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <nav className="w-full border-b bg-background/80 backdrop-blur supports-[backdrop-filter]:bg-background/60 fixed top-0 left-0 z-50 px-4">
+    <nav className={`w-full fixed top-0 left-0 z-50 px-4 transition-all duration-300 ${
+      scrolled 
+        ? 'bg-background/70 backdrop-blur supports-[backdrop-filter]:bg-background/40 shadow-md' 
+        : 'bg-transparent'
+    }`}>
       <div className="max-w-7xl mx-auto flex items-center justify-between relative py-2">
         {/* Logo - Left side */}
         <Link href="/" className="flex items-center">
           <Image 
-            src="/wide_logo.png" 
+            src={scrolled ? "/wide_logo.webp" : "/minimal_logo.webp"}
             alt="MAAMKC Logo" 
             width={500} 
             height={100}
-            className="h-12 w-auto"
+            className="h-12 w-auto transition-all duration-300"
           />
         </Link>
         
@@ -42,7 +61,7 @@ export function Navbar() {
           <NavigationMenu>
             <NavigationMenuList>
               <NavigationMenuItem>
-                <NavigationMenuTrigger>Explore</NavigationMenuTrigger>
+                <NavigationMenuTrigger className={scrolled ? '' : 'bg-transparent text-white hover:bg-white/10 data-[state=open]:bg-white/10'}>Explore</NavigationMenuTrigger>
                 <NavigationMenuContent className="overflow-hidden">
                   <ul className="grid gap-2 md:w-[400px] lg:w-[500px] lg:grid-cols-[.75fr_1fr]">
                     <li className="row-span-3">
@@ -63,22 +82,22 @@ export function Navbar() {
                 </NavigationMenuContent>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={`${navigationMenuTriggerStyle()} ${scrolled ? '' : 'bg-transparent text-white hover:bg-white/10 hover:text-white'}`}>
                   <Link href="/sermons">Sermons</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={`${navigationMenuTriggerStyle()} ${scrolled ? '' : 'bg-transparent text-white hover:bg-white/10 hover:text-white'}`}>
                   <Link href="/gallery">Gallery</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={`${navigationMenuTriggerStyle()} ${scrolled ? '' : 'bg-transparent text-white hover:bg-white/10 hover:text-white'}`}>
                   <Link href="/donate">Donate</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
               <NavigationMenuItem>
-                <NavigationMenuLink asChild className={navigationMenuTriggerStyle()}>
+                <NavigationMenuLink asChild className={`${navigationMenuTriggerStyle()} ${scrolled ? '' : 'bg-transparent text-white hover:bg-white/10 hover:text-white'}`}>
                   <Link href="/contact">Contact</Link>
                 </NavigationMenuLink>
               </NavigationMenuItem>
@@ -88,7 +107,7 @@ export function Navbar() {
 
         {/* Donate Button - Right side */}
         <Link href="/donate" className="hidden md:flex items-center cursor-pointer">
-          <Button className="bg-church-primary text-black hover:bg-church-secondary rounded-full px-8 py-6 cursor-pointer">
+          <Button className="bg-white text-black hover:bg-gray-100 rounded-full px-6 py-3 cursor-pointer">
             Donate
           </Button>
         </Link>
@@ -98,7 +117,11 @@ export function Navbar() {
           <Dialog.Trigger asChild>
             <button
               aria-label="Open menu"
-              className="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-md border border-border bg-background hover:bg-muted transition"
+              className={`md:hidden inline-flex h-10 w-10 items-center justify-center rounded-md transition-all duration-300 ${
+                scrolled 
+                  ? 'border border-border bg-background hover:bg-muted text-foreground' 
+                  : 'border border-white bg-transparent hover:bg-white/20 text-white'
+              }`}
             >
               <svg className="h-5 w-5" stroke="currentColor" fill="none" strokeWidth={2} viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M3 6h18" />

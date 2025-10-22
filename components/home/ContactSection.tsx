@@ -2,7 +2,7 @@ import { Mail, Phone, MapPin } from "lucide-react";
 
 export default function ContactSection() {
   return (
-    <section className="bg-white rounded-[2rem] mx-20 my-8 p-16 mb-34">
+    <section className="bg-white rounded-[2rem] mx-15 my-8 p-16 mb-34">
       <div className="">
         {/* Top-left badge */}
         <div className="flex items-center space-x-3 mb-12 pl-10">

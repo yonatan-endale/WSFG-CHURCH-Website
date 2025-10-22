@@ -2,7 +2,12 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   images: {
-    domains: ['api.builder.io'],
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'api.builder.io',
+      },
+    ],
   },
 };
 

@@ -46,7 +46,7 @@ const TestimonialCard = ({
 
 export default function TestimonialsSection() {
   return (
-    <section className="mx-4 md:mx-34 px-6 py-16">
+    <section className="mx-4 md:p-6 lg:px-15 lg:py-16">
       <div className="flex items-center space-x-4 mb-16">
         <div className="w-2 h-2 bg-black rounded-full"></div>
         <span className="text-black font-medium">Testimonials</span>

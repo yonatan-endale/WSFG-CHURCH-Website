@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function AboutSection() {
   return (
-    <section className="bg-white rounded-[2rem] mx-20 m-8 pt-16 min-h-screen mt-12">
+    <section className="bg-white rounded-[2rem] mx-15  py-16 mt-12">
       {/* Top row: About us tag and header */}
       <div className="flex flex-col lg:flex-row items-start gap-8 mb-12 pl-10 pb-15">
         <div className="flex items-center space-x-3 flex-shrink-0 lg:w-1/3">

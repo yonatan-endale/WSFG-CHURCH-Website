@@ -30,7 +30,6 @@ export default function RootLayout({
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}
       >
         <Navbar />
-        <div className="h-16" />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>

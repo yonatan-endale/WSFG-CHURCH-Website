@@ -7,7 +7,7 @@ export default function StatsSection() {
   ];
 
   return (
-    <section className="px-20 py-16">
+    <section className="px-15 py-16">
       <div className="flex items-center space-x-4 mb-8">
         <div className="w-2 h-2 bg-black rounded-full"></div>
         <span className="text-black font-medium">Our Church in Numbers</span>
