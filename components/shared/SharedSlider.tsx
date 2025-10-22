@@ -8,11 +8,18 @@ import {
   type CarouselApi,
 } from "@/components/shared/carousel";
 import Autoplay from "embla-carousel-autoplay";
-import { useCallback, useEffect, useRef, useState } from "react";
+import {
+  useCallback,
+  useEffect,
+  useRef,
+  useState,
+  type ComponentProps,
+  type ReactNode,
+} from "react";
 
 interface SharedSliderProps {
-  items: React.ReactNode[];
-  options?: any;
+  items: ReactNode[];
+  options?: Omit<ComponentProps<typeof Carousel>, "children">;
   showArrows?: boolean;
 }
 
