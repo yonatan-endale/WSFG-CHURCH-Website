@@ -5,24 +5,20 @@ import Image from "next/image";
 const sermons = [
   {
     src: "https://api.builder.io/api/v1/image/assets/TEMP/62d28c62e6ff69129d3a51f117f809f87bcc2cd0?width=1176",
-    title:
-      "ራእይ 8 መጋቢ አበበ @MAAMKC ምስራቅ አ.አ መሠረተ ክርስቶስ ቤተ ክርስቲያን",
+    title: "መጋቢ ክብሩ | ወጂ ሰሚት ሙሉ ወንጌል",
     isPrimary: true,
   },
   {
     src: "https://api.builder.io/api/v1/image/assets/TEMP/9ff5a6337cf257ad47c801445b6d85a971c2e24a?width=996",
-    title:
-      "ራእይ 8 መጋቢ አበበ @MAAMKC ምስራቅ አ.አ መሠረተ ክርስቶስ ቤተ ክርስቲያን",
+    title: "መጋቢ ክብሩ | ወጂ ሰሚት ሙሉ ወንጌል",
   },
   {
     src: "https://api.builder.io/api/v1/image/assets/TEMP/b7430c250905c3d420aa65ee9118b11af453915f?width=1453",
-    title:
-      "ራእይ 8 መጋቢ አበበ @MAAMKC ምስራቅ አ.አ መሠረተ ክርስቶስ ቤተ ክርስቲያን",
+    title: "መጋቢ ክብሩ | ወጂ ሰሚት ሙሉ ወንጌል",
   },
   {
     src: "https://api.builder.io/api/v1/image/assets/TEMP/62d28c62e6ff69129d3a51f117f809f87bcc2cd0?width=1176",
-    title:
-      "ራእይ 8 መጋቢ አበበ @MAAMKC ምስራቅ አ.አ መሠረተ ክርስቶስ ቤተ ክርስቲያን",
+    title: "መጋቢ ክብሩ | ወጂ ሰሚት ሙሉ ወንጌል",
     isPrimary: true,
   },
 ];
@@ -60,7 +56,11 @@ export default function SermonsSection() {
         <span className="text-black font-medium">Sermons</span>
       </div>
 
-      <SharedSlider items={sermons.map((sermon, index) => <SermonCard key={index} sermon={sermon} />)} />
+      <SharedSlider
+        items={sermons.map((sermon, index) => (
+          <SermonCard key={index} sermon={sermon} />
+        ))}
+      />
 
       <div className="text-center mt-8">
         <Button className="bg-church-primary text-white hover:bg-church-secondary rounded-full px-8 py-4">

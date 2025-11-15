@@ -3,18 +3,48 @@ import { PageHero } from "@/components/ui/PageHero";
 
 const categorizedSermons = {
   "Sunday Sermons": [
-    { title: "Sunday Worship - July 6, 2025", url: "https://www.youtube.com/embed/hMAC7soSFKo?si=Y6hfJkYwgsXDhM4U" },
-    { title: "Sunday Worship - July 7, 2025", url: "https://www.youtube.com/embed/HSOS5pVNHrQ?si=QJL7IFYSgxpvvqPj" },
-    { title: "Sunday Worship - July 8, 2025", url: "https://www.youtube.com/embed/BLwGzH60ikw?si=ADMqSWkAUV_I3_Jg" },
-    { title: "Sunday Worship - July 9, 2025", url: "https://www.youtube.com/embed/GiqPdIiYSlg?si=qR8z6LTxlm3YgLJn" },
-    { title: "Sunday Worship - June 30, 2025", url: "https://www.youtube.com/embed/ERF2Lr1EK98?si=BBM8hvnd7kGjrI6A" },
+    {
+      title: "Sunday Worship - July 6, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Sunday Worship - July 7, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Sunday Worship - July 8, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Sunday Worship - July 9, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Sunday Worship - June 30, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
   ],
   "Youth Night": [
-    { title: "Youth Night - July 1, 2025", url: "https://www.youtube.com/embed/hMAC7soSFKo?si=Y6hfJkYwgsXDhM4U" },
-    { title: "Youth Night - July 3, 2025", url: "https://www.youtube.com/embed/HSOS5pVNHrQ?si=QJL7IFYSgxpvvqPj" },
-    { title: "Youth Night - July 7, 2025", url: "https://www.youtube.com/embed/BLwGzH60ikw?si=ADMqSWkAUV_I3_Jg" },
-    { title: "Youth Night - July 6, 2025", url: "https://www.youtube.com/embed/GiqPdIiYSlg?si=qR8z6LTxlm3YgLJn" },
-    { title: "Youth Night - June 30, 2025", url: "https://www.youtube.com/embed/ERF2Lr1EK98?si=BBM8hvnd7kGjrI6A" },
+    {
+      title: "Youth Night - July 1, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Youth Night - July 3, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Youth Night - July 7, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Youth Night - July 6, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
+    {
+      title: "Youth Night - June 30, 2025",
+      url: "https://youtu.be/dQw4w9WgXcQ?si=1yc1nSYGwgJPxTBA",
+    },
   ],
 };
 
@@ -49,7 +79,11 @@ export default function SermonsPage() {
 
               <div className="flex gap-6 overflow-x-auto pb-4 scrollbar-thin scrollbar-track-blue-100 scrollbar-thumb-blue-300 scrollbar-thumb-rounded-full">
                 {sermons.map((sermon) => (
-                  <SermonVideo key={sermon.title} title={sermon.title} url={sermon.url} />
+                  <SermonVideo
+                    key={sermon.title}
+                    title={sermon.title}
+                    url={sermon.url}
+                  />
                 ))}
               </div>
             </section>
@@ -60,8 +94,16 @@ export default function SermonsPage() {
         <div className="mt-16 text-center">
           <div className="bg-white rounded-2xl shadow-xl p-8 border-2 border-blue-200 max-w-2xl mx-auto">
             <div className="w-16 h-16 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
-              <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 20 20">
-                <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clipRule="evenodd" />
+              <svg
+                className="w-8 h-8 text-white"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  fillRule="evenodd"
+                  d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"
+                  clipRule="evenodd"
+                />
               </svg>
             </div>
 
@@ -70,7 +112,8 @@ export default function SermonsPage() {
             </h3>
 
             <p className="text-gray-600 mb-6">
-              Experience our worship services in person every Sunday at 10:00 AM and Wednesday at 7:00 PM.
+              Experience our worship services in person every Sunday at 10:00 AM
+              and Wednesday at 7:00 PM.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

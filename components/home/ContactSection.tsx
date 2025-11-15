@@ -20,11 +20,12 @@ export default function ContactSection() {
                 Ready to Join Our Family?
               </h2>
             </div>
-            
+
             {/* Right: Description */}
             <div className="w-full lg:w-1/2 flex items-center">
               <p className="text-xl text-gray-700 leading-relaxed">
-                We can&apos;t wait to meet you! Take the next step in your faith journey with us.
+                We can&apos;t wait to meet you! Take the next step in your faith
+                journey with us.
               </p>
             </div>
           </div>
@@ -38,11 +39,11 @@ export default function ContactSection() {
               </div>
               <h3 className="text-lg font-semibold text-black">Email Us</h3>
               <p className="text-sm text-gray-600">Send us a message anytime</p>
-              <a 
-                href="mailto:contact@maamkc.org" 
+              <a
+                href="mailto:info@wsmwc.org"
                 className="text-sm text-teal-800 hover:underline block"
               >
-                contact@maamkc.org
+                info@wsmwc.org
               </a>
             </div>
 
@@ -53,11 +54,11 @@ export default function ContactSection() {
               </div>
               <h3 className="text-lg font-semibold text-black">Call Us</h3>
               <p className="text-sm text-gray-600">We&apos;re here to talk</p>
-              <a 
-                href="tel:+251111234567" 
+              <a
+                href="tel:0911391258"
                 className="text-sm text-teal-800 hover:underline block"
               >
-                +251 11 123 4567
+                0911391258, 0911987438, 0911424231
               </a>
             </div>
 
